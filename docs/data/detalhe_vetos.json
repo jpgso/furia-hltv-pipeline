@@ -4567,5 +4567,11 @@
 	{"partida_id":2400762,"ordem":3,"mapa":"Ancient","acao":"PICK","autor":"ADVERSARIO"},
 	{"partida_id":2400762,"ordem":4,"mapa":"Inferno","acao":"PICK","autor":"FURIA"},
 	{"partida_id":2400762,"ordem":5,"mapa":"Nuke","acao":"BAN","autor":"FURIA"},
-	{"partida_id":2400762,"ordem":6,"mapa":"Mirage","acao":"BAN","autor":"ADVERSARIO"}
+	{"partida_id":2400762,"ordem":6,"mapa":"Mirage","acao":"BAN","autor":"ADVERSARIO"},
+	{"partida_id":2400770,"ordem":1,"mapa":"Nuke","acao":"BAN","autor":"ADVERSARIO"},
+	{"partida_id":2400770,"ordem":2,"mapa":"Anubis","acao":"BAN","autor":"FURIA"},
+	{"partida_id":2400770,"ordem":3,"mapa":"Ancient","acao":"PICK","autor":"ADVERSARIO"},
+	{"partida_id":2400770,"ordem":4,"mapa":"Inferno","acao":"PICK","autor":"FURIA"},
+	{"partida_id":2400770,"ordem":5,"mapa":"Cache","acao":"BAN","autor":"FURIA"},
+	{"partida_id":2400770,"ordem":6,"mapa":"Dust2","acao":"BAN","autor":"ADVERSARIO"}
 ]
