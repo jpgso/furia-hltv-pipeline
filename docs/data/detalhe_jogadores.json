@@ -8783,5 +8783,15 @@
 	{"mapstats_id":245507,"jogador":"KSCERATO","rounds":15,"kills":17,"deaths":6,"adr":122.2,"kast_pct":100.0,"rating":1.99},
 	{"mapstats_id":245507,"jogador":"YEKINDAR","rounds":15,"kills":11,"deaths":10,"adr":86.6,"kast_pct":80.0,"rating":1.04},
 	{"mapstats_id":245507,"jogador":"molodoy","rounds":15,"kills":23,"deaths":4,"adr":127.6,"kast_pct":93.3,"rating":2.54},
-	{"mapstats_id":245507,"jogador":"yuurih","rounds":15,"kills":8,"deaths":5,"adr":69.3,"kast_pct":86.7,"rating":1.11}
+	{"mapstats_id":245507,"jogador":"yuurih","rounds":15,"kills":8,"deaths":5,"adr":69.3,"kast_pct":86.7,"rating":1.11},
+	{"mapstats_id":245687,"jogador":"FalleN","rounds":14,"kills":11,"deaths":7,"adr":79.5,"kast_pct":85.7,"rating":1.33},
+	{"mapstats_id":245687,"jogador":"KSCERATO","rounds":14,"kills":10,"deaths":3,"adr":73.5,"kast_pct":100.0,"rating":1.77},
+	{"mapstats_id":245687,"jogador":"YEKINDAR","rounds":14,"kills":16,"deaths":8,"adr":117.7,"kast_pct":85.7,"rating":1.76},
+	{"mapstats_id":245687,"jogador":"molodoy","rounds":14,"kills":21,"deaths":6,"adr":153.2,"kast_pct":85.7,"rating":2.11},
+	{"mapstats_id":245687,"jogador":"yuurih","rounds":14,"kills":9,"deaths":3,"adr":52.0,"kast_pct":100.0,"rating":1.57},
+	{"mapstats_id":245700,"jogador":"FalleN","rounds":19,"kills":9,"deaths":13,"adr":78.3,"kast_pct":89.5,"rating":1.12},
+	{"mapstats_id":245700,"jogador":"KSCERATO","rounds":19,"kills":12,"deaths":9,"adr":52.0,"kast_pct":68.4,"rating":1.07},
+	{"mapstats_id":245700,"jogador":"YEKINDAR","rounds":19,"kills":17,"deaths":10,"adr":84.8,"kast_pct":89.5,"rating":1.63},
+	{"mapstats_id":245700,"jogador":"molodoy","rounds":19,"kills":18,"deaths":9,"adr":95.4,"kast_pct":89.5,"rating":1.64},
+	{"mapstats_id":245700,"jogador":"yuurih","rounds":19,"kills":10,"deaths":7,"adr":51.2,"kast_pct":78.9,"rating":1.11}
 ]
